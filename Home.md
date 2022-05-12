@@ -3,7 +3,7 @@
 
 Sections
 -----
-- ## [Installation]()
+- ## [Installation](https://github.com/Epic-Oreo/cookieutils/wiki/Installation)
 - ## [Quick Start]()
 - ## [Usage]()
 - ## [Advanced]()
